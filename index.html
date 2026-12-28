@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual LED Controller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>💡 Virtual LED Controller</h1>
+        <p>Control your virtual LED with one click!</p>
+
+        <div class="led" id="led"></div>
+
+        <h2 id="status">LED is OFF</h2>
+
+        <button onclick="toggleLED()" id="toggleBtn">
+            Turn ON
+        </button>
+
+        <button onclick="resetLED()" class="reset">
+            Reset
+        </button>
+
+        <div class="info">
+            <p>LED Status: <span id="state">OFF</span></p>
+            <p>Times Switched ON: <span id="count">0</span></p>
+        </div>
+
+        <p class="footer">Hello Maker | Maker Faire Kochi</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
