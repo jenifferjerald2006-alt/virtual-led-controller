@@ -1,6 +1,7 @@
-maker farire kochi- Challenge week 0
-
 💡 Virtual LED Controller
+
+Maker faire kochi - Challenge week 2
+City:-Trivandrum
 
 🌟 What's the idea?
 
