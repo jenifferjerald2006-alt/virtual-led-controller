@@ -41,6 +41,8 @@ Photographs:-
 
 https://drive.google.com/drive/folders/1s92c7tiGaa0oL0tEn4xoLcR3RP95KdJu
 
+BILL OF MATERIALS:- 0 (Since its a software)
+
 📚 Learning Outcomes
 
 - Understanding HTML, CSS and JavaScript.
